@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wave to earth </title>
+  <link rel="stylesheet" href="ex34.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <div class="brand">wave to earth</div>
+      <div class="links">
+        <a href="#home">首頁</a>
+        <a href="#members">成員介紹</a>
+        <a href="#albums">專輯作品</a>
+        <a href="events.html">活動資訊</a>
+        <a href="#contact">聯絡方式</a>
+      </div>
+    </nav>
+  </header>
+  <section id="home" class="wrap work-bg">
+  <div class="content">
+    <p class="lead">
+      來自韓國的獨立樂團，  
+      以清新旋律與詩意歌詞，  
+      帶你潛入柔和海浪的聲音。
+    </p>
+  </div>
+</section>
+<section id="intro" class="intro">
+  <div class="wrap">
+    <p>
+      來自南韓的獨立樂隊 <strong>wave to earth</strong>，由主唱兼吉他手 Kim Daniel、鼓手 Shin Donggyu 和 貝斯手 Cha Soonjong 組成，於2019年成立。他們以融合爵士與lo-fi的風格，細膩描繪愛情與思念的情感，打造出療癒又深刻的音樂氛圍。
+    </p>
+  </div>
+</section>
+   <section id="members" class="members">
+  <h2>成員介紹</h2>
+  <div class="member-list">
+    <div class="member">
+      <a href="https://www.instagram.com/niellkim_/" target="_blank">
+        <img src="daniel.jpg" alt="主唱" data-hover="12.jpg">
+      </a>
+      <h3>Kim Daniel（金丹尼爾）</h3>
+      <p>主唱/吉他</p>
+    </div>
+    <div class="member">
+      <a href="https://www.instagram.com/dongkiii_/" target="_blank">
+        <img src="鼓手.JPG" alt="鼓手" data-hover="23.jpg">
+      </a>
+      <h3>Shin Donggyu（申董圭）</h3>
+      <p>鼓手</p>
+    </div>
+    <div class="member">
+      <a href="https://www.instagram.com/johnchamusic/" target="_blank">
+        <img src="貝斯.JPG" alt="貝斯" data-hover="34.jpg">
+      </a>
+      <h3>Cha Soonjong（車信宗）</h3>
+      <p>貝斯手</p>
+    </div>
+  </div>
+</section>
+<br>
+<br>
+    <section id="albums" class="albums">
+    <h2>專輯作品</h2>
+  <div class="album-list">
+    <div class="album">
+      <a href="album01.html">
+        <img src="0.01.jpg" alt="0.01專輯封面" />
+      </a>
+      <h3>wave 0.01 (2020)</h3>
+      <p>收錄〈wave〉、〈light〉等代表作。</p>
+    </div>
+    <div class="album">
+      <a href="album02.html">
+        <img src="0.02.jpeg" alt="0.02專輯封面" />
+      </a>
+      <h3>summer flows 0.02 (2021)</h3>
+      <p>收錄〈seasons〉、〈ride〉等代表作。</p>
+    </div>
+    <div class="album">
+      <a href="album0.1f.html">
+        <img src="0.1 flaws and all..jpeg" alt="0.1 flaws and all.專輯封面" />
+      </a>
+      <h3>0.1 flaws and all. (2023)</h3>
+      <p>收錄〈bad〉、〈sunny days〉等代表作。</p>
+    </div>
+  </div>
+</section>
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Instagram：<a href="https://www.instagram.com/wave_to_earth/" target="_blank">@wave_to_earth</a></p>
+       <p>X：<a href="https://x.com/wave_to_earth" target="_blank">@wave_to_earth</a></p>
+      </section>
+  </main>
+  <script>
+document.querySelectorAll(".member img").forEach(img => {
+  const originalSrc = img.getAttribute("src");
+  const hoverSrc = img.getAttribute("data-hover");
+  if (hoverSrc) {
+    img.addEventListener("mouseenter", () => {
+      img.src = hoverSrc;
+    });
+    img.addEventListener("mouseleave", () => {
+      img.src = originalSrc;
+    });
+  }
+});
+</script>
+
+</body>
+</html>

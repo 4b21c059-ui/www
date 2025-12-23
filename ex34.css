@@ -1,0 +1,287 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: linear-gradient(135deg, #0f2027, #040404, #1b2a30);
+  color: #f0f0f0;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: rgba(0, 0, 0, 0.6);
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 10;
+  font-weight: 300;
+}
+.brand {
+  font-size: 24px;
+  font-weight: 300; 
+  color: #c1c1c1;
+  letter-spacing: 2px;
+}
+.links a {
+  color: #c1c1c1;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+  font-weight: 300;
+}
+.links a:hover {
+  color: #000000;
+}
+.work-bg {
+  background-image: url("wave.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: flex-end; 
+  justify-content: center; 
+  color: rgb(222, 222, 222);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 80px;
+}
+.work-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+.work-bg .content {
+  position: relative;
+  z-index: 1;
+  padding: 20px;
+}
+.work-bg h1 {
+  font-size: 70px;
+  letter-spacing: 3px;
+  font-weight: 200; 
+}
+.work-bg .lead {
+  font-size: 22px;
+  margin-top: 10px;
+  line-height: 1.6;
+  font-weight: 200;
+}
+.intro {
+  padding: 80px 40px;
+  text-align: center;
+  background-color: #000000;
+  font-weight: 300;         
+  line-height: 1.8;
+  color: #b6b6b6;
+}
+.intro p {
+  max-width: 800px; 
+  margin: 0 auto;
+  font-size: 18px;
+}
+.members {
+  padding: 100px 40px;
+  text-align: center;
+  font-weight: 300;
+}
+.members h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  font-weight: 200;
+}
+.member-list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.member {
+  width: 250px;
+  font-weight: 300;
+}
+.member img {
+  width: 100%;
+  border-radius: 15px;
+}
+.member h3 {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: 300;
+}
+.member img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.member img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 25px rgba(183, 183, 183, 0.4);
+}
+
+.album-list {
+  display: flex;
+  justify-content: center;  
+  gap: 40px;                
+  flex-wrap: wrap;      
+}
+.album {
+  width: 250px;
+  text-align: center;
+}
+.album img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;  
+  transition: transform 0.3s;
+}
+.album img:hover {
+  transform: scale(1.05);
+}
+.albums h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  font-weight: 200;
+  text-align: center;
+}
+.album h3 {
+  margin: 15px 0 5px;
+  font-size: 18px;
+  font-weight: 300;
+}
+.album p {
+  font-size: 14px;
+  color: #555;
+}
+.albums-detail {
+  padding: 80px 40px;
+  text-align: center;
+}
+.albums-detail h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  font-weight: 200;
+}
+.albums-detail h2 {
+  font-size: 28px;
+  margin: 30px 0 15px;
+  font-weight: 200;
+}
+.albums-detail ol {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.albums-detail a img {
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.albums-detail a img:hover {
+  transform: scale(1.05);
+}
+.albums-detail h1 {
+  font-size: 50px;
+  font-weight: 200;
+  margin-top: 20px;
+}
+.albums-detail h2 {
+  font-size: 30px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+.albums-detail ol li {
+  font-size: 18px;
+  line-height: 1.6;
+}
+.contact {
+  padding: 80px 40px;
+  text-align: center;
+  font-weight: 300;
+}
+.contact a {
+  color: #0077b6;
+  text-decoration: none;
+  font-weight: 300;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+.events {
+  background: url('wtr.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  width: 100vw;
+  min-height: 100vh;
+  padding: 120px 40px;
+  text-align: center;
+  font-weight: 300;
+  color: #fff;
+}
+.events h2 {
+  font-size: 40px;
+  margin-bottom: 50px;
+  font-weight: 200;
+}
+.event-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+.event-card {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 30px;
+  width: 320px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.event-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.15);
+}
+.event-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  font-weight: 300;
+}
+.event-card p {
+  font-size: 16px;
+  margin: 6px 0;
+}
+.event-card a {
+  color: #77c8ff;
+  text-decoration: none;
+}
+.event-card a:hover {
+  text-decoration: underline;
+}
+.event-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.event-card {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
